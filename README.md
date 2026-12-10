@@ -1,6 +1,6 @@
 # Ashok Reddy Bhimavarapu
 
-Data Analyst at Broadridge, with over four years making numbers trustworthy in financial services, healthcare and technology: SQL and dbt data models, automated reconciliation and data quality checks, and the dashboards built on top. M.S. in Information Science (AI and Machine Learning), University at Albany.
+Data Analyst at Broadridge, with over four years making numbers trustworthy in financial services, healthcare and technology: SQL and dbt data models, automated reconciliation and data quality checks, and the dashboards built on top. M.S. in Information Science (Artificial Intelligence and Data Analytics), University at Albany.
 
 **Portfolio:** [ashokreddy010.github.io](https://ashokreddy010.github.io) · **LinkedIn:** [linkedin.com/in/ashokreddy1](https://www.linkedin.com/in/ashokreddy1)
 
